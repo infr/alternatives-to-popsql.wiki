@@ -1,11 +1,11 @@
 [(Originally posted on SaturnSQL.com)](https://saturnsql.com/help/popsql-shutdown)
 
-The PopSQL Shutdown: What It Means and What to Do
+# The PopSQL Shutdown: What It Means and What to Do
 Last updated August 14, 2026 · By the SaturnSQL team
 
 Update · August 2026
 
-The September 1 shutdown has been postponed
+## The September 1 shutdown has been postponed
 
 PopSQL is no longer shutting down on September 1, 2026. Tiger Data has [postponed the retirement](https://popsql.com/blog/popsql-shutdown-postponed) with no new date set. The service stays online in limited support, nothing is being deleted, and the team has committed to at least 90 days’ notice before any future shutdown. Your queries are safe for now, but the product is still being wound down, so it is worth having an exit plan ready.
 
@@ -20,7 +20,7 @@ PopSQL was acquired by Tiger Data (formerly Timescale) in 2024. In early 2026, t
 
 Limited support has not changed. Active development has stopped, no new features or non-critical updates are planned, and only critical security issues and emergency fixes get attention. Existing organizations, queries, connections, API access, and integrations keep working, and billing is unchanged, though annual subscriptions convert to monthly at renewal.
 
-Where things stand
+## Where things stand
 Today: PopSQL runs in limited support with no shutdown date. You can log in, run queries, and use integrations as normal. Nothing is being deleted.
 If a shutdown is announced: Tiger Data has committed to at least 90 days’ notice, so you would have roughly three months to migrate a team.
 Ongoing: No new features, and no fixes beyond critical security. Whatever gaps PopSQL has today, it will still have.
@@ -37,7 +37,7 @@ Write down your schedules. List any scheduled queries or dashboards and where th
 Pick a replacement and import. Choose an alternative and move your queries in. See the options below.
 Tip: Have a large library? GitHub Sync exports everything shared at once, so you don’t have to save queries one at a time. Just remember it only covers shared team queries, so check for any personal queries and download those individually. Set it up now and your library stays mirrored whatever happens next.
 
-Your options after PopSQL
+## Your options after PopSQL
 The right replacement depends on how your team used PopSQL. The full breakdown is in our [PopSQL alternatives comparison](https://saturnsql.com/use-cases/popsql-alternatives), but in short:
 
 SaturnSQL — the closest like-for-like replacement: a browser-based collaborative SQL editor with a shared query library, scheduled queries, schema-aware autocomplete, AI SQL assistance, and Google Sheets export. Free tier, paid plans from €19/month per user. Supports PostgreSQL, MySQL, SQL Server, Redshift, ClickHouse, BigQuery, and DynamoDB.
